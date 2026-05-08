@@ -1,0 +1,15 @@
+Se abre tia portal, se crea o slecciona un proyecto.
+Se elige un dsipositivo o cpu, para este caso el "unespecified cpu 12xx" la version 4.2.
+al no haber seleccionado una cpu especifico elegimos la opcion detect para que detecte nuestro hardware instalado.
+Una vez hecho esto, podremos entrar al proyecto.
+
+Una vez en el proyecto, en la ventana izquierda "start"; seleccionamos el PLC que elegimos, click derecho y "go online".
+En la esquina inferior derecha se observan los avisos como "proyecto abierto" o "connection couldn't be established".
+En este caso la conexion no se pudo establecer. Para solucionarlo: 
+1. Iremos a la barra de herramientas>Accesible devices.
+2. seleccionadmos nuestra interfaz de red
+3. comenzamos la busqueda
+4. deberia aparece nuestro PLC
+5. Lo seleccionamos y presionamos Show
+
+Nuevamente podemos intentar presionar el boton de "go online" esta vez con el mensaje "connected to PLC_1" y una barra de carga que simboliza una conexion activa.

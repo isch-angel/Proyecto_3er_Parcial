@@ -1,0 +1,5 @@
+Documentacion
+
+Rangos de medida de entradas analógicas de tensión e intensidad (SB y SM): https://support.industry.siemens.com/cs/mdm/91696622?c=60506254475&lc=es-MX
+Regulador de voltaje 5V: https://www.alldatasheet.es/datasheet-pdf/view/22634/STMICROELECTRONICS/L7805CV.html
+Termistor TPM36: https://www.analog.com/media/en/technical-documentation/data-sheets/tmp35_36_37.pdf

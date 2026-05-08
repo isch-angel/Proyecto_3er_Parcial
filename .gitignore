@@ -1,0 +1,27 @@
+# Archivos temporales de TIA Portal
+*.tmp
+*.bak
+*.log
+*.ldb
+*.lock
+
+# Carpeta de backup del proyecto
+Backup/
+*.bak
+
+# Archivos de compilación o binarios internos
+Obj/
+Bin/
+
+# Archivos de configuración locales (si existen)
+*.user
+*.userprefs
+
+# Archivos de proyecto de versiones antiguas (opcional)
+*.ap14
+
+# Archivos de autosave
+*.autosave
+
+# Carpeta temporal de TIA Portal
+Tmp/
